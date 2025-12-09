@@ -1,0 +1,1431 @@
+/* Reset та базові стилі */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --burgundy: #601313;
+    --pink: #F5D9D9;
+    --green: #9A9F99;
+}
+
+body {
+    font-family: 'Inria Sans', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--burgundy);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== HEADER =====    */
+.header {
+    position: fixed;
+    width: 100%;
+    height: 120px;
+    left: 0;
+    top: 0;
+    background: var(--pink);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.logo-img {
+    width: 91px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav a {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 29px;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    padding: 8px 16px;
+}
+
+.nav a:hover {
+    background: var(--burgundy);
+    color: var(--pink);
+}
+
+/* ===== MAIN SECTION ===== */
+.main {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.main h1 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.2;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 30px;
+    max-width: 800px;
+}
+
+.main p {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(18px, 3vw, 24px);
+    line-height: 1.4;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    max-width: 1000px;
+    margin-bottom: 50px;
+}
+
+.main button {
+    width: min(359px, 90%);
+    height: 70px;
+    background: var(--pink);
+    border: 2px solid var(--burgundy);
+    border-radius: 35px;
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.main button:hover {
+    background: var(--burgundy);
+    color: var(--pink);
+    transform: translateY(-2px);
+}
+
+/* ===== ABOUT SECTION ===== */
+.about {
+    background: var(--green);
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about h2 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(32px, 4vw, 40px);
+    line-height: 1.2;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 40px;
+}
+
+.about > p {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(20px, 3vw, 28px);
+    line-height: 1.3;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    max-width: 1200px;
+    margin: 0 auto 60px;
+    padding: 0 20px;
+}
+
+.info {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 0 20px;
+}
+
+/* Статистика */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.stat-card {
+    flex: 1;
+    background: var(--pink);
+    border-radius: 25px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 200px;
+    justify-content: center;
+}
+
+.stat-card img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.stat-card h3 {
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: clamp(24px, 3vw, 28px);
+    line-height: 1.2;
+    color: var(--burgundy);
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(16px, 2vw, 19px);
+    line-height: 1.3;
+    color: var(--burgundy);
+}
+
+/* Опис */
+.description {
+    display: flex;
+    gap: 40px;
+    background: var(--pink);
+    border-radius: 25px;
+    padding: 40px;
+}
+
+.desc-block {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.desc-block h2 {
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.2;
+    color: var(--burgundy);
+    margin-bottom: 20px;
+}
+
+.desc-block p {
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: clamp(16px, 2vw, 21px);
+    line-height: 1.4;
+    color: var(--burgundy);
+}
+
+/* ===== PLACES SECTION ===== */
+.places {
+    background: var(--pink);
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.places h2 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(32px, 4vw, 40px);
+    line-height: 1.2;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 20px;
+}
+
+.places h3 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(20px, 3vw, 28px);
+    line-height: 1.3;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 50px;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.places-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1320px;
+    margin: 0 auto 50px;
+    padding: 0 20px;
+}
+
+.place-card {
+    flex: 1;
+    background: var(--green);
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+.place-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.place-info {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.place-info h3 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.3;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 15px;
+}
+
+.place-info p {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(14px, 1.8vw, 18px);
+    line-height: 1.4;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+}
+
+.places-bottom-text {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(20px, 3vw, 28px);
+    line-height: 1.3;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== HISTORY SECTION ===== */
+.history {
+    background: var(--green);
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.history h2 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(32px, 4vw, 40px);
+    line-height: 1.2;
+    text-align: center;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 50px;
+}
+
+.history-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1320px;
+    margin: 0 auto 50px;
+    padding: 0 20px;
+    justify-content: center;
+}
+
+.history-card {
+    flex-grow: 0;
+    flex-shrink: 1;
+    flex-basis: calc(50% - 15px);
+    background: var(--pink);
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    min-height: 200px;
+    box-sizing: border-box;
+}
+
+.history-card .icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+}
+
+.history-card .text {
+    flex: 1;
+}
+
+.history-card h3 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 15px;
+}
+
+.history-card p {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(14px, 1.8vw, 18px);
+    line-height: 1.4;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+}
+
+.modern-history {
+    background: var(--pink);
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 1320px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.modern-history h3 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(18px, 2vw, 20px);
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 20px;
+}
+
+.modern-history p {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(14px, 1.8vw, 18px);
+    line-height: 1.4;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+}
+
+/* ===== GALLERY SECTION ===== */
+.galery {
+    background: var(--pink);
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.galery h2 {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: clamp(32px, 4vw, 42px);
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+    color: var(--burgundy);
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+    justify-content: center;
+}
+
+.grid-item {
+    flex-grow: 0;
+    flex-shrink: 1;
+    flex-basis: calc(33.333% - 14px);
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    max-width: 400px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: var(--burgundy);
+    color: var(--pink);
+    padding: 50px 0 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1320px;
+    margin: 0 auto 30px;
+    padding: 0 20px;
+}
+
+.footer-logo-img {
+    width: 80px;
+    height: auto;
+}
+
+.footer-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-email, .contact-phone {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(14px, 2vw, 18px);
+    line-height: 1.3;
+    letter-spacing: 0.1em;
+    color: var(--pink);
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-item {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-size: clamp(14px, 2vw, 18px);
+    line-height: 1.3;
+    letter-spacing: 0.1em;
+    color: var(--pink);
+}
+
+.social-item a {
+    color: var(--pink);
+    text-decoration: none;
+}
+
+.footer-designer {
+    border-top: 1px solid var(--pink);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-designer p {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-size: clamp(11px, 1.5vw, 13px);
+    line-height: 1.2;
+    letter-spacing: 0.1em;
+    color: var(--pink);
+}
+
+/* ===== MOBILE VERSION (390px) ===== */
+@media (max-width: 390px) {
+    /* Header */
+    .header {
+        width: 100%;
+        height: 83px;
+        padding: 0 15px;
+        position: fixed;
+        justify-content: flex-start; 
+    }
+    
+    .logo-container {
+        position: static;
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+    
+    .logo-img {
+        width: 42px;
+        height: 56px;
+    }
+    
+    .nav {
+        display: none;
+    }
+
+    /* Бургер-меню в правому куті */
+    .burger-menu {
+        display: flex;
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-25%);
+    }
+
+    .nav a {
+        cursor: pointer;
+    }
+
+    /* Main Section */
+    .main {
+        width: 100%;
+        min-height: 524px;
+        margin-top: 83px;
+        padding: 60px 15px;
+    }
+    
+    .main h1 {
+        width: 100%;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0 auto 20px;
+        max-width: 300px;
+    }
+    
+    .main p {
+        width: 100%;
+        font-size: 14px;
+        line-height: 16px;
+        margin: 0 auto 30px;
+        max-width: 350px;
+    }
+    
+    .main button {
+        width: 200px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    /* About Section */
+    .about {
+        width: 100%;
+        padding: 40px 0;
+    }
+    
+    .about h2 {
+        width: 100%;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0 auto 20px;
+        max-width: 247px;
+    }
+    
+    .about > p {
+        width: 100%;
+        font-size: 10px;
+        line-height: 12px;
+        margin: 0 auto 40px;
+        padding: 0 15px;
+        max-width: 366px;
+    }
+    
+    .info {
+        padding: 0 15px;
+        gap: 40px;
+    }
+    
+    /* Статистика */
+    .stats {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .stat-card {
+        width: 210px;
+        height: 126px;
+        padding: 20px;
+        border-radius: 15px;
+        margin: 0;
+        min-height: auto;
+    }
+    
+    .stat-card img {
+        width: 32px;
+        height: 34px;
+        margin-bottom: 10px;
+    }
+    
+    .stat-card h3 {
+        font-size: 16px;
+        line-height: 19px;
+        margin-bottom: 5px;
+    }
+    
+    .stat-card p {
+        font-size: 13px;
+        line-height: 16px;
+    }
+    
+    /* Опис */
+    .description {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+        padding: 25px;
+        border-radius: 17px;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .desc-block h2 {
+        font-size: 15px;
+        line-height: 18px;
+        margin-bottom: 10px;
+    }
+    
+    .desc-block p {
+        font-size: 8px;
+        line-height: 10px;
+    }
+
+    /* Places Section */
+    .places {
+        width: 100%;
+        padding: 40px 0;
+    }
+    
+    .places h2 {
+        width: 100%;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0 auto 20px;
+        max-width: 186px;
+    }
+    
+    .places h3 {
+        display: flex;
+    }
+    
+    .places-container {
+        width: 100%;
+        max-width: 295px;
+        margin: 0 auto 30px;
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .place-card {
+        width: 100%;
+        height: auto;
+        border-radius: 22px;
+        max-width: none;
+    }
+    
+    .place-card img {
+        height: 172px;
+        border-radius: 22px 22px 0 0;
+    }
+    
+    .place-info {
+        padding: 15px;
+    }
+    
+    .place-info h3 {
+        font-size: 13px;
+        line-height: 16px;
+        margin-bottom: 10px;
+    }
+    
+    .place-info p {
+        font-size: 10px;
+        line-height: 12px;
+    }
+    
+    .places-bottom-text {
+        width: 100%;
+        font-size: 15px;
+        line-height: 18px;
+        margin: 0 auto;
+        padding: 0 15px;
+        max-width: 323px;
+    }
+
+    /* History Section */
+    .history {
+        width: 100%;
+        padding: 40px 0;
+    }
+    
+    .history h2 {
+        width: 100%;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0 auto 30px;
+        max-width: 157px;
+    }
+    
+    .history-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto 30px;
+        padding: 0 15px;
+    }
+    
+    .history-card {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        border-radius: 16px;
+        min-height: auto;
+        display: flex;
+        gap: 15px;
+        align-items: flex-start;
+    }
+    
+    .history-card .icon {
+        width: 31px;
+        height: 31px;
+        flex-shrink: 0;
+    }
+    
+    .history-card .text {
+        flex: 1;
+    }
+    
+    .history-card h3 {
+        font-size: 10px;
+        line-height: 12px;
+        margin-bottom: 8px;
+    }
+    
+    .history-card p {
+        font-size: 8px;
+        line-height: 10px;
+    }
+
+    .modern-history {
+        width: 100%;
+        max-width: 360px;
+        height: auto;
+        padding: 15px;
+        border-radius: 16px;
+        margin: 0 auto;
+    }
+    
+    .modern-history h3 {
+        font-size: 10px;
+        line-height: 12px;
+        margin-bottom: 8px;
+    }
+    
+    .modern-history p {
+        font-size: 8px;
+        line-height: 10px;
+    }
+
+    /* Gallery Section */
+    .galery {
+        width: 100%;
+        padding: 40px 0;
+    }
+    
+    .galery h2 {
+        width: 100%;
+        font-size: 20px;
+        line-height: 24px;
+        margin: 0 auto 30px;
+        max-width: 156px;
+    }
+    
+    .gallery-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+    
+    .grid-item {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+        border-radius: 15px;
+        max-width: none;
+    }
+
+    /* Footer */
+    .footer {
+        width: 100%;
+        padding: 30px 0 15px;
+    }
+    
+    .footer-top {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        margin-bottom: 20px;
+        padding: 0 15px;
+    }
+    
+    .footer-logo-img {
+        width: 42px;
+        height: 56px;
+        margin: 0 auto;
+    }
+    
+    .contact-email,
+    .contact-phone,
+    .social-item {
+        width: 100%;
+        font-size: 14px;
+        line-height: 16px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    
+    .footer-designer p {
+        width: 100%;
+        font-size: 14px;
+        line-height: 16px;
+        margin: 0 auto;
+        text-align: center;
+        max-width: 203px;
+    }
+}
+
+/* Бургер-меню */
+.burger-toggle {
+    display: none;
+}
+
+.burger-menu {
+    display: none;
+}
+
+/* Мобільна версія */
+@media (max-width: 390px) {
+    .burger-menu {
+        display: flex !important;
+        flex-direction: column;
+        cursor: pointer;
+        padding: 15px;
+        position: absolute;
+        right: 15px;
+        top: 25px;
+        z-index: 1001;
+    }
+    
+    .burger-menu span {
+        width: 25px;
+        height: 3px;
+        background: #601313;
+        margin: 3px 0;
+        transition: 0.3s;
+        border-radius: 2px;
+    }
+    
+    .nav {
+        display: none;
+    }
+    
+    .burger-toggle:checked ~ .nav {
+        display: flex !important;
+        position: fixed;
+        top: 83px;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: #F5D9D9;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding-top: 50px;
+        gap: 20px;
+        z-index: 1000;
+    }
+    
+    .burger-toggle:checked ~ .nav a {
+        font-size: 18px;
+        padding: 12px 25px;
+        border: 2px solid #601313;
+        border-radius: 20px;
+        text-align: center;
+    }
+    
+    /* Анімація бургеру */
+    .burger-toggle:checked ~ .burger-menu span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    
+    .burger-toggle:checked ~ .burger-menu span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .burger-toggle:checked ~ .burger-menu span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+}
+
+/*5 * /
+/* Адаптивні фонові зображення для секцій */
+.about {
+    background: 
+        linear-gradient(rgba(154, 159, 153, 0.9), rgba(154, 159, 153, 0.9)),
+        url('images/backgrounds/about-bg.jpg') center/cover no-repeat fixed;
+}
+
+.places {
+    background: 
+        linear-gradient(rgba(245, 217, 217, 0.9), rgba(245, 217, 217, 0.9)),
+        url('images/backgrounds/places-bg.jpg') center/cover no-repeat fixed;
+}
+
+.history {
+    background: 
+        linear-gradient(rgba(154, 159, 153, 0.9), rgba(154, 159, 153, 0.9)),
+        url('images/backgrounds/history-bg.jpg') center/cover no-repeat fixed;
+}
+
+.galery {
+    background: 
+        linear-gradient(rgba(245, 217, 217, 0.9), rgba(245, 217, 217, 0.9)),
+        url('images/backgrounds/gallery-bg.jpg') center/cover no-repeat fixed;
+}
+
+/* Мобільна версія для фонів */
+@media (max-width: 390px) {
+    .about,
+    .places,
+    .history,
+    .galery {
+        background-attachment: scroll; 
+        background-size: cover;
+    }
+}
+
+/* Фонове відео */
+.main {
+    position: relative;
+    height: calc(100vh - 120px); /* Враховуємо хедер */
+    min-height: 600px;
+    overflow: hidden;
+    margin-top: 120px;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Легкий градієнт поверх відео для кращого читання тексту */
+.main::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgba(245, 217, 217, 0.15) 0%,
+        rgba(245, 217, 217, 0.3) 100%
+    );
+    z-index: 0;
+}
+
+.main-content {
+    position: relative;
+    z-index: 1;
+    color: var(--burgundy);
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+}
+
+@media (max-width: 390px) {
+    .main {
+        height: calc(100vh - 83px);
+        min-height: 524px;
+        margin-top: 83px;
+    }
+    /* Трохи темніший градієнт для мобільних */
+    .main::before {
+        background: linear-gradient(
+            to bottom,
+            rgba(245, 217, 217, 0.25) 0%,
+            rgba(245, 217, 217, 0.4) 100%
+        );
+    }
+}
+
+/* ===== ПОСИЛАННЯ ДЛЯ ВІДКРИТТЯ ФОРМИ ===== */
+.contact-link-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+}
+
+.contact-link {
+    display: inline-block;
+    padding: 12px 24px;
+    background: var(--burgundy);
+    color: var(--pink);
+    text-decoration: none;
+    border-radius: 25px;
+    font-family: 'Inria Sans';
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(96, 19, 19, 0.3);
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    background: var(--pink);
+    color: var(--burgundy);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(96, 19, 19, 0.4);
+}
+
+/* ===== МОДАЛЬНЕ ВІКНО ===== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+/* Показуємо модалку при кліку на посилання */
+.modal-overlay:target {
+    display: flex;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Контейнер модалки */
+.modal-container {
+    background: var(--pink);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 700px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Кнопка закриття */
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    color: var(--burgundy);
+    text-decoration: none;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.modal-close:hover {
+    background: var(--burgundy);
+    color: var(--pink);
+}
+
+/* Заголовок форми */
+.modal-title {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 28px;
+    color: var(--burgundy);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Форма в модалці */
+.modal-form {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    padding: 25px;
+}
+
+/* Fieldset для модальної форми */
+.modal-form fieldset {
+    border: 2px solid var(--burgundy);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.modal-form legend {
+    font-family: 'Inria Sans';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    color: var(--burgundy);
+    padding: 0 15px;
+}
+
+/* Поля вводу для модальної форми */
+.modal-form input[type="text"],
+.modal-form input[type="email"],
+.modal-form input[type="tel"],
+.modal-form input[type="date"],
+.modal-form input[type="file"],
+.modal-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid var(--burgundy);
+    border-radius: 8px;
+    background: white;
+    font-family: 'Inria Sans';
+    font-size: 15px;
+    color: var(--burgundy);
+    transition: all 0.3s;
+}
+
+.modal-form input[type="text"]:focus,
+.modal-form input[type="email"]:focus,
+.modal-form input[type="tel"]:focus,
+.modal-form input[type="date"]:focus,
+.modal-form textarea:focus {
+    outline: none;
+    border-color: var(--burgundy);
+    box-shadow: 0 0 0 3px rgba(96, 19, 19, 0.2);
+}
+
+.modal-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Кнопка Submit в модалці */
+.modal-form .submit-btn {
+    padding: 14px 50px;
+    background: var(--burgundy);
+    color: var(--pink);
+    border: 2px solid var(--burgundy);
+    border-radius: 25px;
+    font-family: 'Inria Sans';
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.1em;
+}
+
+/* Зміна кольору при наведенні */
+.modal-form .submit-btn:hover {
+    background: var(--pink);
+    color: var(--burgundy);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(96, 19, 19, 0.3);
+}
+
+/* ===== МОБІЛЬНА ВЕРСІЯ ===== */
+@media (max-width: 390px) {
+    .contact-link-container {
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .contact-link {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .modal-container {
+        padding: 20px 15px;
+        max-height: 85vh;
+    }
+    
+    .modal-title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+    
+    .modal-form {
+        padding: 15px;
+    }
+    
+    .modal-form fieldset {
+        padding: 15px;
+    }
+    
+    .modal-form legend {
+        font-size: 16px;
+    }
+    
+    .modal-form input[type="text"],
+    .modal-form input[type="email"],
+    .modal-form input[type="tel"],
+    .modal-form input[type="date"],
+    .modal-form input[type="file"],
+    .modal-form textarea {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+    
+    .modal-form .submit-btn {
+        padding: 12px 40px;
+        font-size: 14px;
+        width: 100%;
+    }
+    
+    .modal-close {
+        top: 10px;
+        right: 15px;
+        font-size: 24px;
+    }
+}
+
+/* 7 Стилі для кнопок "Детальніше" */
+
+.details-btn {
+    padding: 10px 20px;
+    background-color: var(--burgundy);
+    color: var(--pink);
+    border: 2px solid var(--burgundy);
+    border-radius: 25px;
+    font-family: 'Inria Sans', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.details-btn:hover {
+    background-color: var(--pink);
+    color: var(--burgundy);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(96, 19, 19, 0.3);
+}
+
+/* Специфічні стилі для різних секцій */
+
+/* Для статистичних карток */
+.stat-card .details-btn {
+    margin-top: 15px;
+    padding: 8px 16px;
+    font-size: 12px;
+}
+
+/* Для блоків опису */
+.desc-block .details-btn {
+    margin-top: 20px;
+}
+
+/* Для карток місць */
+.place-info .details-btn {
+    margin-top: 15px;
+}
+
+/* Для карток історії */
+.history-card .details-btn {
+    margin-top: 15px;
+}
+
+/* Медіа-запит для мобільних */
+@media (max-width: 390px) {
+    .details-btn {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+
+    .stat-card .details-btn {
+        padding: 6px 12px;
+        font-size: 10px;
+    }
+}

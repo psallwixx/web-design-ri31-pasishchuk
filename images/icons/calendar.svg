@@ -1,0 +1,43 @@
+<svg width="56" height="55" viewBox="0 0 56 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_23_2" fill="white">
+<rect x="0.00012207" y="42.5332" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="0.00012207" y="42.5332" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-1-inside-1_23_2)"/>
+<mask id="path-2-inside-2_23_2" fill="white">
+<rect x="0.00012207" y="27.3429" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="0.00012207" y="27.3429" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-2-inside-2_23_2)"/>
+<mask id="path-3-inside-3_23_2" fill="white">
+<rect x="14.6851" y="42.5332" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="14.6851" y="42.5332" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-3-inside-3_23_2)"/>
+<mask id="path-4-inside-4_23_2" fill="white">
+<rect x="29.3699" y="42.5332" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="29.3699" y="42.5332" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-4-inside-4_23_2)"/>
+<mask id="path-5-inside-5_23_2" fill="white">
+<rect x="14.6851" y="27.3429" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="14.6851" y="27.3429" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-5-inside-5_23_2)"/>
+<mask id="path-6-inside-6_23_2" fill="white">
+<rect x="14.6851" y="12.1523" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="14.6851" y="12.1523" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-6-inside-6_23_2)"/>
+<mask id="path-7-inside-7_23_2" fill="white">
+<rect x="29.3699" y="27.3429" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="29.3699" y="27.3429" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-7-inside-7_23_2)"/>
+<mask id="path-8-inside-8_23_2" fill="white">
+<rect x="29.3699" y="12.1523" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="29.3699" y="12.1523" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-8-inside-8_23_2)"/>
+<mask id="path-9-inside-9_23_2" fill="white">
+<rect x="44.0548" y="27.3429" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="44.0548" y="27.3429" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-9-inside-9_23_2)"/>
+<mask id="path-10-inside-10_23_2" fill="white">
+<rect x="44.0548" y="12.1523" width="11.7479" height="12.1524" rx="0.587067"/>
+</mask>
+<rect x="44.0548" y="12.1523" width="11.7479" height="12.1524" rx="0.587067" stroke="#601313" stroke-width="2.34827" mask="url(#path-10-inside-10_23_2)"/>
+<path d="M1.17383 0.586914H54.6289C54.9529 0.587089 55.2157 0.849848 55.2158 1.17383V8.52734H0.586914V1.17383C0.587078 0.849842 0.849841 0.587079 1.17383 0.586914Z" stroke="#601313" stroke-width="1.17413"/>
+</svg>
